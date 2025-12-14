@@ -1,31 +1,105 @@
-[![MasterHead](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)](https://rishavchanda.io)
+[![MasterHead](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)](#)
+
 <h1 align="center">Hi 👋, I'm Aditya Rane</h1>
-<h3 align="center">I am in my final year of Elelctronics and Telecommunication Engineering at Symbiosis Institute of Technology, Pune. Along with my degree, I also work on Computer Vision and Deep Learning Projects. I am a big time Robotics Enthusiast!</h3>
+
+<h3 align="center">
+Data Analyst at MiQ Digital | AI & ML Engineer | Gold Medalist | Award-Winning Problem Solver
+</h3>
+
 <img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/68/f3/ff/68f3ff8ddc1699f6234abee4e1d58dd9.gif">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=xdityxrxne&label=Profile%20views&color=0e75b6&style=flat" alt="xdityxrxne" /> </p>
+---
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+### 🚀 About Me
 
-- 🔭 I’m currently working on [Autonomous Medical Robot](https://github.com/xdityxRxne/Projects/tree/main/Medical%20Robot)
+I’m a **Data Analyst at MiQ Digital**, working at the intersection of **data, business intelligence, and AI-driven decision-making**.  
+I specialize in turning **large-scale data into actionable insights** and building **end-to-end AI/ML solutions**.
 
-- 🌱 I’m currently learning **Deep learning PyTorch Framework**
+- 🏆 **Gold Medalist** – B.Tech Electronics & Telecommunication, Symbiosis Institute of Technology, Pune  
+- 🏅 **MiQ Individual & Team Impact Award Winner**  
+- 💼 Experience across **AdTech, ML, Computer Vision, and Analytics**
+- 🎯 Long-term goal: **AI Product Engineer / Full-Stack AI Engineer** building scalable products
 
-- 👯 I’m looking to collaborate on **Computer Vision and Deep Learning Projects**
+---
 
-- 🤝 I’m looking for help with **finding an internship and a mentor in this field.**
+### 🔭 What I’m Working On
 
-- 💬 Ask me about **Tensorflow, Neurel Networks, Torchvision**
+- 📊 **Advanced Data Analytics & Business Intelligence** (SQL, Python, Databricks, PySpark)
+- 🤖 **AI & ML Projects** (LLMs, Computer Vision, Predictive Analytics)
+- 🧠 Building **end-to-end AI products** (Data → Model → API → UI)
+- 🌍 Scaling **Ed-Tech initiatives** for underprivileged schools in North-East India
 
-- 📫 How to reach me **message me on [Linkedin](https://www.linkedin.com/in/aditya-rane-802098140/)**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/aditya-rane-802098140/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/aditya-rane-802098140/" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/__adityeah__/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/__adityeah__/" height="30" width="40" /></a>
+### 🌱 Currently Learning
+
+- **LLMs & GenAI Applications**
+- **AI System Design & MLOps**
+- **Full-Stack AI Development (FastAPI, Streamlit, Cloud)**
+- **Advanced Statistics & Experimentation (A/B Testing, Causal Inference)**
+
+---
+
+### 👯 Open to Collaborate On
+
+- AI / ML / LLM-powered products  
+- Data Analytics & Decision Science projects  
+- Computer Vision & Automation systems  
+- Impact-driven tech & Ed-Tech platforms  
+
+---
+
+### 💬 Ask Me About
+
+- Data Analytics (SQL, Python, Pandas, PySpark)
+- AdTech & Measurement Frameworks
+- Machine Learning & Deep Learning
+- LLM-based Applications & AI Products
+- Resume, Career Growth & MS Abroad Strategy
+
+---
+
+### 📫 Reach Me At
+
+- 💼 LinkedIn: [Aditya Rane](https://www.linkedin.com/in/aditya-rane-802098140/)
+- 📧 Open to meaningful collaborations & discussions
+
+---
+
+### 🛠️ Languages & Tools
+
+**Programming & Data**
+- Python, SQL, Pandas, NumPy, PySpark, Excel
+
+**ML / AI**
+- Scikit-learn, PyTorch, TensorFlow, OpenCV, LLMs
+
+**Data & Cloud**
+- Databricks, AWS, MySQL
+
+**Visualization & BI**
+- Power BI, Tableau, Matplotlib, Seaborn
+
+**Engineering**
+- Git, Linux, FastAPI, Streamlit
+
+---
+
+### 📌 Notable Projects
+
+- 🔍 **Market Research & Insight Generation Tool**
+- 🛡️ **AI-based Intruder Detection System**
+- 🤖 **Autonomous Medical Robot**
+- 📈 **Trust Measurement Framework for Government Targeting (AdTech)**
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=xdityxrxne&theme=tokyonight" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=xdityxrxne&" alt="xdityxrxne" /></p>
+⭐ *I believe in building skills that compound — data, AI, systems, and impact.*
