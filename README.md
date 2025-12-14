@@ -3,7 +3,7 @@
 <h1 align="center">Hi 👋, I'm Aditya Rane</h1>
 
 <h3 align="center">
-Data Analyst at MiQ Digital | AI & ML Engineer | Gold Medalist | Award-Winning Problem Solver
+Data Analyst @ MiQ Digital | AI & ML Engineer | Python, SQL, PySpark | LLM & AI Product Builder
 </h3>
 
 <img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/68/f3/ff/68f3ff8ddc1699f6234abee4e1d58dd9.gif">
@@ -12,31 +12,31 @@ Data Analyst at MiQ Digital | AI & ML Engineer | Gold Medalist | Award-Winning P
 
 ### 🚀 About Me
 
-I’m a **Data Analyst at MiQ Digital**, working at the intersection of **data, business intelligence, and AI-driven decision-making**.  
-I specialize in turning **large-scale data into actionable insights** and building **end-to-end AI/ML solutions**.
+I am a **Data Analyst at MiQ Digital**, working on **large-scale data, analytics, and AI-driven insights** in the AdTech domain.  
+My focus is on converting **complex datasets into business-impacting decisions** and building **end-to-end AI/ML products**.
 
-- 🏆 **Gold Medalist** – B.Tech Electronics & Telecommunication, Symbiosis Institute of Technology, Pune  
+- 🏆 **Gold Medalist** — B.Tech Electronics & Telecommunication, Symbiosis Institute of Technology, Pune  
 - 🏅 **MiQ Individual & Team Impact Award Winner**  
-- 💼 Experience across **AdTech, ML, Computer Vision, and Analytics**
-- 🎯 Long-term goal: **AI Product Engineer / Full-Stack AI Engineer** building scalable products
+- 💼 Experience across **AdTech, Data Analytics, Machine Learning & Computer Vision**
+- 🎯 Career goal: **AI Product Engineer / Full-Stack AI Engineer**
 
 ---
 
 ### 🔭 What I’m Working On
 
-- 📊 **Advanced Data Analytics & Business Intelligence** (SQL, Python, Databricks, PySpark)
-- 🤖 **AI & ML Projects** (LLMs, Computer Vision, Predictive Analytics)
-- 🧠 Building **end-to-end AI products** (Data → Model → API → UI)
-- 🌍 Scaling **Ed-Tech initiatives** for underprivileged schools in North-East India
+- 📊 Advanced **Data Analytics & Business Intelligence** (Python, SQL, PySpark, Databricks)
+- 🤖 **AI / ML & LLM-based applications**
+- 🧠 Designing **end-to-end AI products** (Data → Model → API → UI)
+- 🌍 Impact-driven **Ed-Tech & analytics solutions**
 
 ---
 
 ### 🌱 Currently Learning
 
-- **LLMs & GenAI Applications**
-- **AI System Design & MLOps**
-- **Full-Stack AI Development (FastAPI, Streamlit, Cloud)**
-- **Advanced Statistics & Experimentation (A/B Testing, Causal Inference)**
+- Large Language Models & Generative AI
+- MLOps & AI System Design
+- Full-Stack AI Development (FastAPI, Streamlit, Cloud)
+- Advanced Statistics, A/B Testing & Causal Inference
 
 ---
 
@@ -45,7 +45,7 @@ I specialize in turning **large-scale data into actionable insights** and buildi
 - AI / ML / LLM-powered products  
 - Data Analytics & Decision Science projects  
 - Computer Vision & Automation systems  
-- Impact-driven tech & Ed-Tech platforms  
+- Impact-driven technology initiatives  
 
 ---
 
@@ -54,24 +54,24 @@ I specialize in turning **large-scale data into actionable insights** and buildi
 - Data Analytics (SQL, Python, Pandas, PySpark)
 - AdTech & Measurement Frameworks
 - Machine Learning & Deep Learning
-- LLM-based Applications & AI Products
-- Resume, Career Growth & MS Abroad Strategy
+- LLM-based Applications
+- Career growth, resumes & MS abroad strategy
 
 ---
 
-### 📫 Reach Me At
+### 📫 Connect With Me
 
 - 💼 LinkedIn: [Aditya Rane](https://www.linkedin.com/in/aditya-rane-802098140/)
-- 📧 Open to meaningful collaborations & discussions
+- 💬 Open to meaningful collaborations & discussions
 
 ---
 
-### 🛠️ Languages & Tools
+### 🛠 Languages & Tools
 
 **Programming & Data**
 - Python, SQL, Pandas, NumPy, PySpark, Excel
 
-**ML / AI**
+**Machine Learning & AI**
 - Scikit-learn, PyTorch, TensorFlow, OpenCV, LLMs
 
 **Data & Cloud**
@@ -87,19 +87,24 @@ I specialize in turning **large-scale data into actionable insights** and buildi
 
 ### 📌 Notable Projects
 
-- 🔍 **Market Research & Insight Generation Tool**
+- 🔍 **AI Market Research & Insight Generation Tool**
+- 📈 **AdTech Trust Measurement Framework**
 - 🛡️ **AI-based Intruder Detection System**
 - 🤖 **Autonomous Medical Robot**
-- 📈 **Trust Measurement Framework for Government Targeting (AdTech)**
+- 📊 **Insight Genie – LLM-powered Analytics App**
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=xdityxrxne&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=xdityxrxne&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=xdityxrxne&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-⭐ *I believe in building skills that compound — data, AI, systems, and impact.*
+⭐ *I believe in building skills that compound — data, AI, systems, and real-world impact.*
